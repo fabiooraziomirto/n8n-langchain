@@ -46,6 +46,9 @@ int list_remove(List *list, int data);
 // Check if list contains data
 int list_contains(const List *list, int data);
 
+// Find index of data in list (-1 if not found)
+int list_find(const List *list, int data);
+
 // Print list contents
 void list_print(const List *list);
 

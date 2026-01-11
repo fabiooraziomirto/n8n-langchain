@@ -132,6 +132,24 @@ int list_contains(const List *list, int data) {
   return 0;
 }
 
+int list_find(const List *list, int data) {
+  if (list == NULL) {
+    return -1;
+  }
+
+  int index = 0;
+  Node *current = list->head;
+  while (current != NULL) {
+    if (current->data == data) {
+      return index;
+    }
+    current = current->next;
+    index++;
+  }
+
+  return -1; // Not found
+}
+
 void list_print(const List *list) {
   if (list == NULL) {
     printf("List is NULL\n");
